@@ -1,0 +1,12 @@
+{
+  "name": "@contoso/frontend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "lint": "node -e \"require('./src/app.js'); console.log('lint ok')\"",
+    "build": "node -e \"const f=require('fs');f.mkdirSync('dist',{recursive:true});f.cpSync('src','dist',{recursive:true});console.log('frontend built')\"",
+    "test": "node --test"
+  }
+}

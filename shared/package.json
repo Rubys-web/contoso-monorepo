@@ -1,0 +1,10 @@
+{
+  "name": "@contoso/shared",
+  "version": "1.0.0",
+  "private": true,
+  "main": "utils/logger.js",
+  "scripts": {
+    "lint": "node -e \"require('./utils/logger.js');require('./utils/retry.js');require('./types/order.js');console.log('lint ok')\"",
+    "test": "node -e \"const{createLogger}=require('./utils/logger');createLogger('t').info('ok');console.log('shared tests ok')\""
+  }
+}

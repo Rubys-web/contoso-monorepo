@@ -1,0 +1,12 @@
+{
+  "name": "@contoso/backend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "lint": "node -e \"require('./src/server.js'); console.log('lint ok')\"",
+    "build": "node -e \"require('fs').mkdirSync('dist',{recursive:true}); require('fs').cpSync('src','dist/src',{recursive:true}); console.log('backend built')\"",
+    "test": "node --test"
+  }
+}
